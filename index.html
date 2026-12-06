@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chanda Banerjee — Blueprint Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="blueprint-shell">
+    <!-- Top Masthead -->
+    <header class="masthead">
+      <div class="masthead-cell brand-box">
+        <span class="doc-code">SPEC // CB-2026</span>
+        <strong id="spec-name">CHANDA BANERJEE</strong>
+      </div>
+
+      <nav class="masthead-nav" aria-label="Primary Navigation">
+        <a href="#hero">01 / Hero</a>
+        <a href="#profile">02 / Profile</a>
+        <a href="#plates">03 / Visual Plates</a>
+        <a href="#work">04 / Work</a>
+        <a href="#contact">05 / Contact</a>
+      </nav>
+
+      <div class="masthead-cell status-box">
+        <span class="pulse-dot"></span>
+        <span>CSE GRADUATE</span>
+      </div>
+    </header>
+
+    <!-- 01. Asymmetric Split Hero with Ticket/Spec Sidebar -->
+    <section id="hero" class="hero-band">
+      <div class="hero-main">
+        <p class="kicker" data-placeholder="Role Line">FRONTEND DESIGN • UI/UX • PHOTOSHOP &amp; LIGHTROOM</p>
+        <h1 class="display-title" data-placeholder="Main Headline">
+          Interfaces built with <span class="highlight-mint">system logic</span> &amp; <span class="highlight-coral">tactile tone.</span>
+        </h1>
+        <p class="hero-copy" id="hero-summary" data-placeholder="Hero Summary">
+          I am Chanda Banerjee, a graduate student in the Department of Computer Science and Engineering at Delta Computer Science College, crafting clean frontend interfaces, intuitive UI/UX flows, and color-graded imagery in Photoshop and Lightroom.
+        </p>
+
+        <div class="cta-group">
+          <a href="#work" class="btn-brutal">View Selected Work →</a>
+          <a href="#plates" class="btn-wire">Inspect Visual Plates</a>
+        </div>
+      </div>
+
+      <aside class="hero-sidebar">
+        <div class="portrait-card">
+          <div class="portrait-header">
+            <span>IMG_01.PNG</span>
+            <span>HERO FRAME</span>
+          </div>
+          <div class="portrait-crop">
+            <img src="hero.png" alt="Chanda Banerjee portrait" />
+          </div>
+          <div class="portrait-footer">
+            <span>SUBJECT: CHANDA BANERJEE</span>
+            <span>DEPT: CSE</span>
+          </div>
+        </div>
+
+        <dl class="spec-list" data-placeholder="Quick Facts (Update Later)">
+          <div>
+            <dt>INSTITUTION</dt>
+            <dd>Delta Computer Science College</dd>
+          </div>
+          <div>
+            <dt>DISCIPLINE</dt>
+            <dd>Computer Science &amp; Engineering (Graduate)</dd>
+          </div>
+          <div>
+            <dt>STACK</dt>
+            <dd>Frontend • UI/UX • PS • Lightroom</dd>
+          </div>
+        </dl>
+      </aside>
+    </section>
+
+    <!-- 02. Horizontal Index Profile & Capabilities -->
+    <section id="profile" class="band">
+      <div class="band-head">
+        <span class="band-num">02</span>
+        <h2>PROFILE &amp; CAPABILITY INDEX</h2>
+        <span class="band-note" data-placeholder="Editable Section Note">PLACEHOLDER DETAILS — REPLACE WHEN READY</span>
+      </div>
+
+      <div class="profile-layout">
+        <div class="bio-column" data-placeholder="Biography Block">
+          <h3>Academic Foundation Meets Visual Craft</h3>
+          <p>
+            Studying Computer Science and Engineering at Delta Computer Science College has shaped how I structure problems: clear state, predictable hierarchy, and fast execution.
+          </p>
+          <p>
+            Alongside frontend and UI/UX design, I spend time in Photoshop and Lightroom refining exposure, contrast, skin tones, and visual compositing so every screen feels intentional.
+          </p>
+        </div>
+
+        <div class="matrix-column" id="skills-matrix" data-placeholder="Skills & Tools (Edit in script.js)">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. Interactive Visual Specimen Plates (Photoshop & Lightroom) -->
+    <section id="plates" class="band band-tinted">
+      <div class="band-head">
+        <span class="band-num">03</span>
+        <h2>PHOTOSHOP &amp; LIGHTROOM SPECIMEN PLATES</h2>
+        <span class="band-note">CLICK A PLATE TO APPLY GRADE TO HERO PORTRAIT</span>
+      </div>
+
+      <div class="plates-grid" id="plates-grid">
+        <!-- Populated by script.js -->
+      </div>
+    </section>
+
+    <!-- 04. Filterable Work Index -->
+    <section id="work" class="band">
+      <div class="band-head">
+        <span class="band-num">04</span>
+        <h2>SELECTED WORK ARCHIVE</h2>
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button class="filter-chip active" data-filter="all" type="button">ALL (4)</button>
+          <button class="filter-chip" data-filter="frontend" type="button">FRONTEND</button>
+          <button class="filter-chip" data-filter="uiux" type="button">UI/UX</button>
+          <button class="filter-chip" data-filter="photo" type="button">PS / LR</button>
+        </div>
+      </div>
+
+      <div class="archive-table" id="archive-list" data-placeholder="Projects List (Edit in script.js)">
+        <!-- Populated by script.js -->
+      </div>
+    </section>
+
+    <!-- 05. Footer -->
+    <footer id="contact" class="footer-band">
+      <div class="footer-grid">
+        <div data-placeholder="Contact Details">
+          <span class="kicker">OPEN FOR CONVERSATIONS &amp; PROJECTS</span>
+          <h3>Chanda Banerjee</h3>
+          <p>CSE Graduate, Delta Computer Science College</p>
+        </div>
+
+        <div class="footer-right" data-placeholder="Email & Links">
+          <a href="mailto:hello@chandabanerjee-placeholder.com" class="email-link" id="contact-email">
+            hello@chandabanerjee-placeholder.com ↗
+          </a>
+          <div class="link-row">
+            <a href="#hero">Back to Top ↑</a>
+            <span>•</span>
+            <span>© <span id="year"></span></span>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
